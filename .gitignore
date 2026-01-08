@@ -1,0 +1,17 @@
+# Ignore the heavy dataset folder
+landscape_dataset/
+data/
+
+# Ignore the computed index file (users should generate their own)
+index.pt
+*.pt
+
+# Ignore Python system files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment (if you have one)
+venv/
+env/
+.env
+.DS_Store
